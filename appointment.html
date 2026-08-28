@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Book a private consultation with our professional travel consultants at WanderLux Travel Agency.">
+  <title>Appointment Request | WanderLux Travel Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- High-Fashion Luxury Editorial Font Pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header-nav">
+    <div class="container nav-container">
+     <a href="index.html" class="brand-logo" aria-label="WanderLux Travel Agency Home">
+        <div class="logo-emblem">
+          <span class="emblem-glyph">✦</span>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-name">Wander<em>Lux</em></span>
+          <span class="logo-tagline">Atelier de Voyage</span>
+        </div>
+      </a>      
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="destinations.html" class="nav-link">Destinations &amp; Services</a></li>
+          <li><a href="calculator.html" class="nav-link">Cost Calculator</a></li>
+          <li><a href="appointment.html" class="nav-link active">Book Appointment</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-tag">Personalized Consultation</span>
+      <h1>Schedule an Appointment</h1>
+      <p>Meet our senior travel advisors in-person or virtually to tailor your dream holiday experience.</p>
+    </div>
+  </section>
+
+  <main class="section-padding bg-cream">
+    <div class="container">
+      <div class="calculator-wrapper reveal" style="max-width: 750px;">
+
+        <!-- Success Message Banner -->
+        <div id="appointmentSuccessMsg" class="success-banner" role="alert">
+          <strong>Thank you!</strong> Your appointment request has been submitted successfully. A WanderLux consultant will confirm your schedule within 24 hours.
+        </div>
+
+        <div class="section-title" style="margin-bottom: 2rem;">
+          <h2>Request a Travel Consultation</h2>
+          <p>Please fill out the required details below and our team will get in touch promptly.</p>
+        </div>
+
+        <!-- Appointment Form with Strict Validation Fields -->
+        <form id="appointmentBookingForm" novalidate>
+          
+          <!-- Full Name Field -->
+          <div class="form-group">
+            <label for="apptName" class="form-label">Full Name *</label>
+            <input type="text" id="apptName" class="form-control" placeholder="e.g. Jane Doe" required>
+            <span class="form-feedback">Please enter your full name.</span>
+          </div>
+
+          <!-- Email and Phone Fields -->
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="apptEmail" class="form-label">Email Address *</label>
+              <input type="email" id="apptEmail" class="form-control" placeholder="e.g. jane@example.com" required>
+              <span class="form-feedback">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="apptPhone" class="form-label">Phone Number *</label>
+              <input type="tel" id="apptPhone" class="form-control" placeholder="e.g. +61 400 123 456" required>
+              <span class="form-feedback">Please enter a valid contact phone number.</span>
+            </div>
+          </div>
+
+          <!-- Preferred Date Field -->
+          <div class="form-group">
+            <label for="apptDate" class="form-label">Preferred Appointment Date *</label>
+            <input type="date" id="apptDate" class="form-control" required>
+            <span class="form-feedback">Please choose a preferred consultation date.</span>
+          </div>
+
+          <!-- Message / Notes Field -->
+          <div class="form-group">
+            <label for="apptMessage" class="form-label">Travel Notes / Destination Interests *</label>
+            <textarea id="apptMessage" class="form-control" rows="4" placeholder="Tell us about the destinations you wish to visit, group size, and any special requirements..." required></textarea>
+            <span class="form-feedback">Please provide brief details on your travel requirements.</span>
+          </div>
+
+          <!-- Submit Button -->
+          <div style="text-align: center; margin-top: 2rem;">
+            <button type="submit" class="btn btn-primary" style="width: 100%; max-width: 300px;">
+              Submit Appointment Request
+            </button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 WanderLux Travel Agency. Appointment Booking Desk.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

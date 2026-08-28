@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculate your customized holiday cost instantly with WanderLux Travel Agency's Trip Cost Estimator tool.">
+  <title>Trip Cost Calculator | WanderLux Travel Agency</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- High-Fashion Luxury Editorial Font Pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header-nav">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="WanderLux Travel Agency Home">
+        <div class="logo-emblem">
+          <span class="emblem-glyph">✦</span>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-name">Wander<em>Lux</em></span>
+          <span class="logo-tagline">Atelier de Voyage</span>
+        </div>
+      </a>      
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
+      <nav>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="destinations.html" class="nav-link">Destinations &amp; Services</a></li>
+          <li><a href="calculator.html" class="nav-link active">Cost Calculator</a></li>
+          <li><a href="appointment.html" class="nav-link">Book Appointment</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-tag">Interactive Planning</span>
+      <h1>Trip Cost Calculator</h1>
+      <p>Estimate your holiday budget accurately based on destination, duration, travelers, and travel style preference.</p>
+    </div>
+  </section>
+
+  <main class="section-padding bg-cream">
+    <div class="container">
+      <div class="calculator-wrapper reveal">
+        <div class="section-title" style="margin-bottom: 2rem;">
+          <h2>Estimate Your Journey</h2>
+          <p>Select your preferences below to receive an instant, transparent cost estimation.</p>
+        </div>
+
+        <form id="tripCostCalculatorForm" novalidate>
+          <!-- 1. Destination Input -->
+          <div class="form-group">
+            <label for="calcDestination" class="form-label">Select Destination *</label>
+            <select id="calcDestination" class="form-control" required>
+              <option value="" disabled selected>-- Choose your destination --</option>
+              <option value="175">Bali, Indonesia ($175/day base)</option>
+              <option value="260">Fiji Islands ($260/day base)</option>
+              <option value="340">Paris &amp; French Riviera ($340/day base)</option>
+              <option value="310">Kyoto &amp; Tokyo, Japan ($310/day base)</option>
+              <option value="380">Swiss Alps &amp; Zurich ($380/day base)</option>
+              <option value="390">Santorini &amp; Greek Isles ($390/day base)</option>
+              <option value="420">Maldives Atolls ($420/day base)</option>
+            </select>
+          </div>
+
+          <!-- 2. Number of Travellers & Days (Grid Layout) -->
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="calcTravellers" class="form-label">Number of Travellers *</label>
+              <input type="number" id="calcTravellers" class="form-control" min="1" max="20" value="2" required placeholder="e.g. 2">
+            </div>
+
+            <div class="form-group">
+              <label for="calcDays" class="form-label">Duration (Number of Days) *</label>
+              <input type="number" id="calcDays" class="form-control" min="1" max="60" value="5" required placeholder="e.g. 5">
+            </div>
+          </div>
+
+          <!-- 3. Travel Style Radio Selection -->
+          <div class="form-group">
+            <label class="form-label">Travel Style Preference *</label>
+            <div class="radio-tiles">
+              <div class="radio-tile">
+                <input type="radio" name="travelStyle" id="styleBudget" value="0.8" data-label="Budget">
+                <label for="styleBudget">
+                  <strong>Budget</strong>
+                  <span>Comfortable 3-star stays &amp; group transfers</span>
+                </label>
+              </div>
+
+              <div class="radio-tile">
+                <input type="radio" name="travelStyle" id="styleStandard" value="1.0" data-label="Standard" checked>
+                <label for="styleStandard">
+                  <strong>Standard</strong>
+                  <span>4-star resorts, private cars &amp; selected tours</span>
+                </label>
+              </div>
+
+              <div class="radio-tile">
+                <input type="radio" name="travelStyle" id="styleLuxury" value="1.6" data-label="Luxury">
+                <label for="styleLuxury">
+                  <strong>Luxury</strong>
+                  <span>5-star suites, private guides &amp; VIP access</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Submit Button -->
+          <div style="margin-top: 2rem; text-align: center;">
+            <button type="submit" class="btn btn-primary" style="width: 100%; max-width: 320px; font-size: 1.05rem;">
+              Calculate Estimate
+            </button>
+          </div>
+        </form>
+
+        <!-- Result Box (Exact Required Format in Assignment Brief) -->
+        <div id="calcResultBox" class="calc-result-box" role="region" aria-live="polite">
+          <div class="result-total" id="calcResultTotal">Estimated Total: $0 AUD</div>
+          <div class="result-note" id="calcResultNote"></div>
+          <div style="margin-top: 1.5rem;">
+            <a href="appointment.html" class="btn btn-navy" style="font-size: 0.9rem;">Book This Package Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 WanderLux Travel Agency. Trip Cost Calculator Engine.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

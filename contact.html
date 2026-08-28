@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact WanderLux Travel Agency. Send us a message, view our Melbourne office address, or call our travel desk.">
+  <meta name="keywords" content="contact travel agency, luxury travel booking, Melbourne travel consultant">
+  <title>Contact Us | WanderLux Travel Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- High-Fashion Luxury Editorial Font Pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header-nav" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="WanderLux Travel Agency Home">
+        <div class="logo-emblem">
+          <span class="emblem-glyph">✦</span>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-name">Wander<em>Lux</em></span>
+          <span class="logo-tagline">Atelier de Voyage</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <nav role="navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="destinations.html" class="nav-link">Destinations &amp; Services</a></li>
+          <li><a href="calculator.html" class="nav-link">Cost Calculator</a></li>
+          <li><a href="appointment.html" class="nav-link">Book Appointment</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-tag">Get in Touch</span>
+      <h1>Contact WanderLux</h1>
+      <p>We are here to assist with all your inquiries, customized tour plans, and luxury booking requirements.</p>
+    </div>
+  </section>
+
+  <main class="section-padding bg-cream">
+    <div class="container">
+      <div class="contact-layout reveal">
+
+        <!-- Contact Information & Map Column -->
+        <div class="info-box">
+          <h3>Agency Information</h3>
+          
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div>
+              <strong>Head Office Address:</strong>
+              <p>Level 14, 120 Collins Street, Melbourne VIC 3000, Australia</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div>
+              <strong>Phone Line:</strong>
+              <p>+61 (03) 9876 5432 / Toll-Free: 1800 890 LUX</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">✉</div>
+            <div>
+              <strong>Email Inquiries:</strong>
+              <p>concierge@wanderluxtravel.com.au</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">⏱</div>
+            <div>
+              <strong>Consulting Hours:</strong>
+              <p>Mon – Fri: 9:00 AM – 6:00 PM<br>Saturday: 10:00 AM – 3:00 PM (By Appointment)</p>
+            </div>
+          </div>
+
+          <!-- Embedded Interactive Map (Google Maps Embed) -->
+          <div class="map-container">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.8385385572975!2d144.96918667683938!3d-37.813627934253335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642b5883efdc9%3A0xbef0b7a8a6582ea!2s120%20Collins%20St%2C%20Melbourne%20VIC%203000!5e0!3m2!1sen!2sau!4v1700000000000!5m2!1sen!2sau" 
+              width="100%" 
+              height="220" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="WanderLux Travel Agency Office Location Map">
+            </iframe>
+          </div>
+        </div>
+
+        <!-- Direct Email Contact Form Column -->
+        <div style="background: #ffffff; padding: 2.5rem; border-radius: 8px; box-shadow: var(--shadow-sm); border: 1px solid var(--border-light);">
+          
+          <!-- Dynamic Success Banner -->
+          <div id="contactSuccessMsg" class="success-banner" role="alert" style="display: none;">
+            <strong>Message Sent!</strong> Your email has been delivered directly to our travel concierge desk.
+          </div>
+
+          <h3 style="margin-bottom: 1.5rem;">Send Us a Message</h3>
+
+          <!-- Formspree Endpoint for direct email delivery -->
+          <form id="contactDirectForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" novalidate>
+            <div class="form-group">
+              <label for="contactName" class="form-label">Your Name *</label>
+              <input type="text" id="contactName" name="name" class="form-control" placeholder="e.g. Michael Smith" required>
+              <span class="form-feedback">Please provide your name.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactEmail" class="form-label">Your Email Address *</label>
+              <input type="email" id="contactEmail" name="email" class="form-control" placeholder="e.g. michael@example.com" required>
+              <span class="form-feedback">Please provide a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactSubject" class="form-label">Subject *</label>
+              <input type="text" id="contactSubject" name="subject" class="form-control" placeholder="e.g. Inquiry regarding Europe Guided Tour" required>
+              <span class="form-feedback">Please enter a subject for your message.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="contactMessage" class="form-label">Your Message *</label>
+              <textarea id="contactMessage" name="message" class="form-control" rows="5" placeholder="Write your question or request here..." required></textarea>
+              <span class="form-feedback">Please enter your message before sending.</span>
+            </div>
+
+            <button type="submit" id="contactSubmitBtn" class="btn btn-primary" style="width: 100%;">
+              Send Direct Message
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-bottom">
+      <p>&copy; 2026 WanderLux Travel Agency. Contact Desk.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

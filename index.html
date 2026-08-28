@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WanderLux Travel Agency offers bespoke luxury holiday planning, guided international tours, honeymoon specials, and instant online trip estimations.">
+  <meta name="keywords" content="luxury travel, vacation planner, guided tours, honeymoon packages, travel agency">
+  <meta name="author" content="WanderLux Travel Agency">
+  <title>WanderLux Travel Agency | Bespoke Journeys & Luxury Holidays</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- High-Fashion Luxury Editorial Font Pairing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Top Sticky Navigation Bar -->
+  <header class="header-nav" role="banner">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="WanderLux Travel Agency Home">
+        <div class="logo-emblem">
+          <span class="emblem-glyph">✦</span>
+        </div>
+        <div class="logo-text-group">
+          <span class="logo-name">Wander<em>Lux</em></span>
+          <span class="logo-tagline">Atelier de Voyage</span>
+        </div>
+      </a>
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false">☰</button>
+      <nav role="navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="destinations.html" class="nav-link">Destinations &amp; Services</a></li>
+          <li><a href="calculator.html" class="nav-link">Cost Calculator</a></li>
+          <li><a href="appointment.html" class="nav-link">Book Appointment</a></li>
+          <li><a href="about.html" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Rotating Hero Banner Slider -->
+    <section class="hero-slider" aria-label="Featured Holiday Destinations">
+      <!-- Slide 1 -->
+      <div class="slide active">
+        <img class="slide-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1600&q=80" alt="Tropical villa in Bali overlooking clear waters">
+        <div class="slide-content">
+          <span class="section-tag">Curated Luxury Escapes</span>
+          <h1>Experience Bali's Hidden Splendour</h1>
+          <p>Hand-crafted private villas, tranquil temple tours, and authentic Indonesian wellness sanctuaries.</p>
+          <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+            <a href="calculator.html" class="btn btn-primary">Estimate Trip Cost</a>
+            <a href="destinations.html" class="btn btn-outline">Explore Packages</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="slide">
+        <img class="slide-img" src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1600&q=80" alt="Parisian skyline with the Eiffel Tower at sunset">
+        <div class="slide-content">
+          <span class="section-tag">Iconic European Romance</span>
+          <h1>Classic Paris &amp; French Riviera</h1>
+          <p>Michelin-star dining experiences, exclusive museum entries, and five-star boutique accommodation.</p>
+          <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+            <a href="appointment.html" class="btn btn-primary">Consult an Expert</a>
+            <a href="destinations.html" class="btn btn-outline">View Tour Itinerary</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="slide">
+        <img class="slide-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80" alt="Majestic mountain lake in Switzerland">
+        <div class="slide-content">
+          <span class="section-tag">Alpine Wonders</span>
+          <h1>Swiss Alps &amp; Glacier Express</h1>
+          <p>Scenic panoramic railway journeys, luxury ski lodges, and pristine alpine nature adventures.</p>
+          <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+            <a href="calculator.html" class="btn btn-primary">Calculate Costs</a>
+            <a href="destinations.html" class="btn btn-outline">Discover More</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slider Pagination Controls -->
+      <div class="slider-controls" aria-label="Slider navigation dots">
+        <button class="slider-dot active" aria-label="Slide 1"></button>
+        <button class="slider-dot" aria-label="Slide 2"></button>
+        <button class="slider-dot" aria-label="Slide 3"></button>
+      </div>
+    </section>
+
+    <!-- Agency Introduction Section -->
+    <section class="section-padding bg-white">
+      <div class="container reveal">
+        <div class="section-title">
+          <span class="section-tag">Why Choose WanderLux</span>
+          <h2>Tailored Travel Beyond Expectations</h2>
+          <p>At WanderLux Travel Agency, we believe travel is not merely about visiting destinations—it is about creating seamless, lifelong memories with bespoke concierge care.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-body" style="text-align: center;">
+              <div style="font-size: 2.5rem; color: var(--primary-gold); margin-bottom: 1rem;">✈</div>
+              <h3>Curated Itineraries</h3>
+              <p>Every schedule is customized by veteran travel consultants matching your personal pace and style.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body" style="text-align: center;">
+              <div style="font-size: 2.5rem; color: var(--primary-gold); margin-bottom: 1rem;">★</div>
+              <h3>5-Star Accommodations</h3>
+              <p>Hand-selected boutique properties, beachfront resorts, and luxury private villas worldwide.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-body" style="text-align: center;">
+              <div style="font-size: 2.5rem; color: var(--primary-gold); margin-bottom: 1rem;">⏱</div>
+              <h3>24/7 Concierge Support</h3>
+              <p>Direct assistance on the ground for transfers, dining reservations, and flight adjustments.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Travel Packages Highlights -->
+    <section class="section-padding bg-cream">
+      <div class="container reveal">
+        <div class="section-title">
+          <span class="section-tag">Signature Journeys</span>
+          <h2>Popular Travel Highlights</h2>
+          <p>Explore our most sought-after signature packages crafted for the discerning modern explorer.</p>
+        </div>
+
+        <div class="card-grid">
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <span class="card-badge">Top Seller</span>
+              <img src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=700&q=80" alt="Overwater bungalow in the Maldives">
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>7 Days / 6 Nights</span>
+                <span>Maldives</span>
+              </div>
+              <h3>Maldives Azure Overwater Retreat</h3>
+              <p>Private water bungalow stay, inclusive of all speed-boat transfers, daily sunset cruises, and spa vouchers.</p>
+              <div class="card-footer">
+                <div class="card-price">$3,490 <span>/ person</span></div>
+                <a href="calculator.html" class="btn btn-navy" style="padding: 0.5rem 1rem;">Quote Trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <span class="card-badge">Cultural</span>
+              <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=80" alt="Kyoto temple surrounded by Japanese autumn leaves">
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>10 Days / 9 Nights</span>
+                <span>Japan</span>
+              </div>
+              <h3>Kyoto &amp; Tokyo Heritage Trail</h3>
+              <p>Bullet train passes, tea ceremonies, guided culinary walks, and luxury Ryokan hot-spring experience.</p>
+              <div class="card-footer">
+                <div class="card-price">$4,150 <span>/ person</span></div>
+                <a href="calculator.html" class="btn btn-navy" style="padding: 0.5rem 1rem;">Quote Trip</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card-img-wrap">
+              <span class="card-badge">Romance</span>
+              <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?auto=format&fit=crop&w=700&q=80" alt="White houses in Santorini overlooking the Aegean sea">
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span>8 Days / 7 Nights</span>
+                <span>Greece</span>
+              </div>
+              <h3>Santorini &amp; Mykonos Odyssey</h3>
+              <p>Caldera cliffside suites, semi-private catamaran sailing, wine tasting tours, and VIP club access.</p>
+              <div class="card-footer">
+                <div class="card-price">$3,850 <span>/ person</span></div>
+                <a href="calculator.html" class="btn btn-navy" style="padding: 0.5rem 1rem;">Quote Trip</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="destinations.html" class="btn btn-primary">View All Available Services</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="brand-logo" style="margin-bottom: 1rem;">Wander<span>Lux</span></div>
+        <p>WanderLux Travel Agency delivers premium, bespoke itineraries  for global leisure seekers and corporate travellers alike.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="calculator.html">Cost Calculator</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Specialties</h4>
+        <ul class="footer-links">
+          <li><a href="destinations.html">Guided Tours</a></li>
+          <li><a href="destinations.html">Honeymoon Specials</a></li>
+          <li><a href="destinations.html">Flights &amp; Luxury Hotels</a></li>
+          <li><a href="appointment.html">Private Consultation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Desk</h4>
+        <p>Level 14, 120 Collins Street, Melbourne VIC 3000</p>
+        <p><strong>Phone:</strong> +61 (03) 9876 5432</p>
+        <p><strong>Email:</strong> bookings@wanderluxtravel.com.au</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 WanderLux Travel Agency.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
